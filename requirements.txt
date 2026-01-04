@@ -1,0 +1,2 @@
+# No external dependencies required - using standard library only
+# This application uses only Python standard library modules

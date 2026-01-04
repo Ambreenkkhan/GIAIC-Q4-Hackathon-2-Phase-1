@@ -1,55 +1,39 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
-
+# Memory Console–Based Application (AI-Native, Spec-Driven System) Constitution
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0 (initial version)
+- Added principles: Spec-Driven Development (SDD), Deterministic Behavior Before AI Augmentation, Progressive Enhancement Across Phases, AI Components Must Be Constrained and Auditable, Cloud-Native and Agent-Native Architecture, Reproducibility and Debuggability
+- Added sections: Technology Stack and Phase Requirements, Development Workflow and Quality Gates
+- Templates requiring updates: ⚠ pending review of .specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-Driven Development (SDD)
+All implementation derives from written specifications; Every phase must have a clear functional specification before implementation; Specs are the source of truth, not code
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Deterministic Behavior Before AI Augmentation
+Systems must function deterministically before AI integration; Explicit memory modeling and lifecycle management required; Memory structures must be documented (schema, purpose, lifecycle)
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Progressive Enhancement Across Phases
+Progressive enhancement across phases with no premature optimization; Each phase must compile, run, and pass tests independently; No skipped phases or hidden coupling
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### AI Components Must Be Constrained and Auditable
+AI components must be constrained, auditable, and tool-driven; AI actions must route through defined tools and APIs; Memory reads/writes must be explicit and logged; No hallucinated state changes allowed
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Cloud-Native and Agent-Native Architecture
+Cloud-native and agent-native architecture with reproducibility and debuggability at every stage; Backward compatibility between phases unless explicitly deprecated; Event-driven architecture and service-to-service communication
 
-### [PRINCIPLE_6_NAME]
+### Reproducibility and Debuggability
+Reproducibility and debuggability at every stage; All services containerized with reproducible and configurable deployment artifacts; Systems must remain stateless between restarts
 
+## Technology Stack and Phase Requirements
+Technology stack requirements and phase-specific implementations: Phase I (Python, Claude Code, Spec-Kit), Phase II (Next.js, FastAPI, SQLModel, Neon DB), Phase III (OpenAI ChatKit, Agents SDK, Official MCP SDK), Phase IV (Docker, Minikube, Helm, kubectl-ai, kagent), Phase V (Kafka, Dapr, DigitalOcean DOKS)
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow and Quality Gates
+Development workflow must follow spec-driven principles with explicit interfaces and data contracts; Code review requirements must verify compliance with all principles; Testing gates include functional, integration, and phase-specific validation
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+Constitution supersedes all other practices; Amendments require documentation, approval, and migration plan; All PRs/reviews must verify compliance; Complexity must be justified; Use CLAUDE.md for runtime development guidance
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-04 | **Last Amended**: 2026-01-04
